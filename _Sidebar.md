@@ -8,5 +8,6 @@
     * [Using LED `int` arrays](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Designing-Your-Own-Patterns:-Using-LED-int-arrays)
     * [Using LEDText for Text](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Designing-Your-Own-Patterns:-Using-LEDText-for-Text)
     * [Using LEDMatrix for Shapes](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Designing-Your-Own-Patterns:-Using-LEDMatrix-for-Shapes)
+    * [Drawing Individual Pixels](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Designing-Your-Own-Patterns:-Drawing-Individual-Pixels)
   * Notes
     * [PROGMEM](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Notes:-PROGMEM)
