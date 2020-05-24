@@ -122,6 +122,7 @@ Perfect. We're almost done. Finally, we're going to head back to our main `.ino`
 ```
 FastLED.clear();
 drawPattern(intArrayName, SIZE_NAME, hexcode-of-the-colour-you-want);
+FastLED.show();
 delay(nanoseconds);
 ```
 
@@ -130,6 +131,7 @@ Use a hex picker to find the colour and place `0x` before it. So, in this case,
 ```
 FastLED.clear();
 drawPattern(visorHeart, VISOR_HEART, 0xFF0000);
+FastLED.show();
 delay(500);
 ```
 
