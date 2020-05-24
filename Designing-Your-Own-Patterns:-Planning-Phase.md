@@ -1,4 +1,4 @@
-Now that you've started wiring up your patters, you're probably eager to start making your own LED creations. Luckily, the Arduino community has made it very easy to work with LED matrices. First, though, we need to put down our ideas on pape- er, screen.
+Now that you've started wiring up your matrices, you're probably eager to start making your own LED creations. Luckily, the Arduino community has made it very easy to work with LED matrices. First, though, we need to put down our ideas on pape- er, screen.
 
 The best way I've found for designing matrix patterns is [Pixilart](https://pixilart.com/draw). It lets you create, animate and export pixel art, and it's all free and online.
 
