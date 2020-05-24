@@ -19,6 +19,6 @@ So, if I wanted to draw a pixel at `2, 3` (index `13`), I can use one of the fol
 
 `ledmatrix.DrawPixel(2, 3, 0xFFFFFF);`
 
-`leds[13] = 0xFFFFFF`
+`leds[13] = 0xFFFFFF;`
 
-`singleLED(13, 0xFFFFFF)`
+`singleLED(13, 0xFFFFFF);`
