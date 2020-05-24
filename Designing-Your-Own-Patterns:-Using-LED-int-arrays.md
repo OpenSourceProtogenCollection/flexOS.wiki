@@ -1,4 +1,4 @@
-LED `int` arrays are best suited towards graphics which are complex enough that they need to be dotted pixel by pixel. For text, please see _Using LEDText for Text_. For shapes such as lines, rectangles, and circles, please see _Using cLEDMatrix for Shapes_.
+LED `int` arrays are best suited towards graphics which are complex enough that they need to be dotted pixel by pixel. For text, please see _Using LEDText for Text_. For shapes such as lines, rectangles, and circles, please see _Using LEDMatrix for Shapes_.
 
 In essence, LED `int` arrays give the matrix a list of exactly which LEDs you want to light. They are time-consuming to create and take up space; however, they give you complete freedom to customize your matrix however you like.
 
