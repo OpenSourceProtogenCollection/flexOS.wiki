@@ -1,4 +1,4 @@
-LEDText can only draw text (shocker). For simple shapes made of lines and rectangles, please see _Using cLEDMatrix for Shapes_. For complex shapes that require pixel-by-pixel design, see __Using LED `int` arrays__.
+LEDText can only draw text (shocker). For simple shapes made of lines and rectangles, please see _Using LEDMatrix for Shapes_. For complex shapes that require pixel-by-pixel design, see __Using LED `int` arrays__.
 
 LEDText provides a simple way to display scrolling text. It can also be hacked around a bit to display static text. I'm going to go over the basics here, but you should really head over to its own [wiki](https://github.com/AaronLiddiment/LEDText/wiki).
 
