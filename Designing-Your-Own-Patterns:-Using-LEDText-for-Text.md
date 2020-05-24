@@ -6,10 +6,11 @@ When setting up your project, create a config.h file and a declarations.h file i
 
 ![Creating and adding files to your Arduino sketch](https://i.postimg.cc/YSd7V9cs/screenshot-12.png)
 
-To begin using LEDText, first make sure you have all of the essential declarations in your main file, as well as your config.h.
+To begin using LEDText, first make sure you have all of the essential declarations in your main file, as well as your `config.h`.
 
-config.h:
+`config.h`:
 
+```
 #ifndef config_h
 #define config_h
 #include <FastLED.h>
@@ -31,8 +32,11 @@ config.h:
 
 #define BRIGHTNESS 5 // brightness of LEDs
 #endif
+```
+
 main:
 
+```
 #include "config.h" // this file includes our libraries and device-specific variables
 #include "declarations.h" // this file includes variables for LED patterns
 
@@ -78,6 +82,7 @@ void drawPattern(uint16_t patternArray[], int patternSize, long int colour) {
     }
   }
 }
+```
 
 Alright, now that you're set up, let's get started. In your `declarations.h`, add the following:
 
