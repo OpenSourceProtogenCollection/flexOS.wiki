@@ -10,4 +10,4 @@
     * [Using LEDMatrix for Shapes](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Using-LEDMatrix-for-Shapes)
     * [Drawing Individual Pixels](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Drawing-Individual-Pixels)
   * Notes
-    * [PROGMEM](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Notes:-PROGMEM)
+    * [PROGMEM](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/PROGMEM)
