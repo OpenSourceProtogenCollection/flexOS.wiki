@@ -90,11 +90,17 @@ The first thing we're going to create is the `int` array itself. Follow me.
 Let's break this down:
 
 `const`: This array is a "constant". It can't be changed during the program.
+
 `uint16_t`: This array will be filled with unsigned 16-bit integers, ie positive or negative whole numbers.
+
 `arrayName`: This is the name of your array. Name it something appropriate, so when you go to use it you won't forget what it is. For example, if this animation is of a smile, maybe use `smileMouth`.
+
 `[]`: Indicates this is an array of integers rather than just one single integer.
+
 `PROGMEM`: This array will be stored in ROM instead of RAM. See _Notes: PROGMEM_ for more info on this.
+
 `{1, 2, 3}`: These are going to be the index numbers of your LEDs. Take a look at the places on your design grid where pixels are lit up, and put those numbers in here.
+
 `;`: Almost every statement in C/C++ ends in a semicolon. It tells the IDE "hey, this command is done".
 
 So let's design this heart using an `int` array:
