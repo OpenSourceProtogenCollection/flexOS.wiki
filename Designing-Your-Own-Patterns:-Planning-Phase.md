@@ -16,4 +16,12 @@ Of course, the same can be done for any size matrix, such as our 8x32 visor matr
 
 The best way to learn about this kind of software is to use it. It's fairly user-friendly. Make sure to download your frames, gifs and `.pixil` files once you've finished a drawing.
 
+One last thing before we're finished. You're going to want to create a grid for your matrix, based on how it reacted in the `blink.ino` sketch. I've provided a sample 8x32 grid in `matrix-design/grid.png`, along with the Word file I created it from in case you need to modify it. 
+
+![8x32 matrix grid](https://raw.githubusercontent.com/JaredTheWolf/OpenSourceProtogenCollection/master/matrix-design/grid.png)
+
+Take an image overlay program and overlay the grid on the screen, using "Actual Size" settings. Line up the grid with your design and take a screenshot of it like below. This will give you all the coordinates you need.
+
+![Overlaying the matrix grid on a custom design](https://i.postimg.cc/TwcdT9WC/screenshot-10.png)
+
 In the next few pages, we'll take a look at a few ways to draw these images onto our matrices.
