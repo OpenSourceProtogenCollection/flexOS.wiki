@@ -7,3 +7,4 @@
     * [The Planning Phase](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Designing-Your-Own-Patterns:-Planning-Phase)
     * [Using LED `int` arrays](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Designing-Your-Own-Patterns:-Using-LED-int-arrays)
     * [Using LEDText for Text](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Designing-Your-Own-Patterns:-Using-LEDText-for-Text)
+    * [Using LEDMatrix for Shapes](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Designing-Your-Own-Patterns:-Using-LEDMatrix-for-Shapes)
