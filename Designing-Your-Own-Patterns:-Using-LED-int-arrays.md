@@ -136,3 +136,5 @@ delay(500);
 ```
 
 Upload that code to your Arduino, and with any luck you should see your design come to life. If not, and you're having trouble debugging your code, open an [Issue](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/issues) or contact me on [Telegram](https://t.me/JaredTamana).
+
+![Successfully displaying a heart on an 8x32 matrix](https://i.postimg.cc/XvKS5kkF/IMG-20200524-031703.jpg)
