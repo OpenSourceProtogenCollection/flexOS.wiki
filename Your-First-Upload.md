@@ -1,4 +1,8 @@
-Your 8x8 matrix is wired, and now you want to see it come to life! Let's plug your microcontroller into the computer and launch the Arduino IDE.
+Your 8x8 matrix is wired, and now you want to see it come to life! 
+
+First, if you bought one of the Arduino "knockoffs" that I recommended, you'll need to install the CH340 driver so your computer will recognize the microcontroller. [Drivers can be found on this page.](https://sparks.gogo.co.nz/ch340.html)
+
+Let's plug your microcontroller into the computer and launch the Arduino IDE.
 
 Once it's launched, the first thing you want to do is head into Tools and select your board. Next, head to Tools > Port and select your port. Don't know which port? Easy - unplug your microcontroller, close the menu, and reopen it. Whichever port disappeared is the one you want to select.
 

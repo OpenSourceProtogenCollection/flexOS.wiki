@@ -1,7 +1,7 @@
 If you are using a microcontroller with a limited amount of RAM, such as the Arduino Nano, you will very quickly run out of space when creating LED arrays.
 
 The solution is to store these values in ROM and pull them into RAM as you need them. This is PROGMEM's job.
-When getting a value that has been given the PROGMEM modifier, you must use one of the provided macros to access the value. It's not always clear which macro you should use, as it's a bit abstract (as is all memory mapping), but for the scope of this program pgm_read_word(&array[i]) is all you need.
+When getting a value that has been given the PROGMEM modifier, you must use one of the provided macros to access the value. It's not always clear which macro you should use, as it's a bit abstract (as is all memory mapping), but for the scope of this program `pgm_read_word(&array[i])` is all you need.
 
 In OSPC's code, all PGM code is currently handled by `drawPattern()`.
 
