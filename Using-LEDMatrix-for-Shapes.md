@@ -1,6 +1,6 @@
 LEDMatrix is best suited towards simpler patterns that can be drawn using shapes and lines. For more complex patters that require pixel-by-pixel design please see _Using LED `int` arrays_. For text, please see _Using LEDText for Text_.
 
-LEDMatrix is a library that allows you to easily draw shapes onto a matrix. With this, you can combine shapes to create pictures. It's quicker and easier than using `int` arrays, but is a bit less precise.
+LEDMatrix is a library that allows you to easily draw shapes onto a matrix. With this, you can combine shapes to create pictures. It's quicker and easier than using `int` arrays, but is a bit less precise and can create sloppy code if your patterns or animations are more complex.
 
 When setting up your project, create a `config.h` file and a `declarations.h` file in the same folder as your sketch .ino file, then add them to the workflow under Sketch > Add File.
 
