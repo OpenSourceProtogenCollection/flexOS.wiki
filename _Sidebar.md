@@ -15,3 +15,4 @@
 	* [Reading Serial on Arduino](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Reading-Serial-on-Arduino)
   * Notes
     * [PROGMEM](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/PROGMEM)
+    * [Complying with GPL](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Complying_with_GPL)
