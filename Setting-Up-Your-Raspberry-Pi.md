@@ -16,4 +16,14 @@ Some people recommend using PuTTY on Windows for SSH connections, but I prefer W
 
 If you want access to the desktop, you'll need to use VNC. You can get it at [VNC's download page](https://www.realvnc.com/en/connect/download/viewer/), or for [Chocolatey](https://chocolatey.org/) users, `choco install vnc-viewer`.
 
+If you ever want to transfer files between your host computer and the RPi, you can use [the scp command](http://www.hypexr.org/linux_scp_help.php) on the host computer. For example:
+
+``` 
+# copy a file from your host computer to your Raspberry Pi
+scp C:\Users\you\Desktop\yourfile.txt pi@192.168.4.1:/home/pi/Desktop
+
+# copy a file from the Pi to your host computer
+scp pi@192.168.4.1:/home/pi/Desktop/yourfile.txt C:\Users\you\Desktop
+```
+
 Alright, all the setup is done. Next, we'll go through the serial connection between your Pi and Arduinos.
