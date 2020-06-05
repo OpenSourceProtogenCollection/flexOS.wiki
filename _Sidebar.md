@@ -13,6 +13,8 @@
 	* [Initial Setup](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Setting-Up-Your-Raspberry-Pi)
 	* [Working with Python](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Working-With-Python)
 	* [Reading Serial on Arduino](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Reading-Serial-on-Arduino)
+  * Getting Out On The Con Floor
+	* [Setting Up ProtogenSSH](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Setting-Up-ProtogenSSH)
   * Notes
     * [PROGMEM](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/PROGMEM)
     * [Complying with GPL](https://github.com/JaredTheWolf/OpenSourceProtogenCollection/wiki/Complying-with-GPL)
