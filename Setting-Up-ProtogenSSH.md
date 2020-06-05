@@ -9,3 +9,7 @@ Once the app launches, you can press `Create Custom Script` and enter a title, c
 Here is an example of a custom script in ProtogenSSH.
 
 ![Example setup of custom script on ProtogenSSH](https://i.postimg.cc/cHFPyx6B/Screenshot-20200605-183146517.jpg)
+
+Before your buttons are ready for prime-time, make sure you put your Pi credentials in the Settings page:
+
+![Adding credentials to ProtogenSSH](https://i.postimg.cc/8PmKqk3J/Screenshot-20200605-184044658.jpg)
