@@ -2,7 +2,7 @@ Your 8x8 matrix is wired, and now you want to see it come to life!
 
 First, we'll install the software we need. Go install `git` for [Windows](https://gitforwindows.org/), [macOS](https://git-scm.com/download/mac) (using `brew`) or Linux (through your package manager). Also install the [Arduino IDE](https://www.arduino.cc/en/Main/Software). If you bought one of the Arduino "knockoffs" that I recommended, you may need to install the CH340 driver so your computer will recognize the microcontroller. [Drivers can be found on this page.](https://sparks.gogo.co.nz/ch340.html)
 
-Now, we'll grab this repository's code. Note that for GPLv3 compliance you must reupload any code you modify, so we'll need to fork the repo. Go to [the repo homepage](https://github.com/JaredTheWolf/OpenSourceProtogenCollection) while logged in (sign up, if you haven't) and click the fork button. Once it's forked, click Clone or Download and copy the URL.
+Now, we'll grab this repository's code. I really encourage anyone looking to use this code to reupload any of their changes so others can learn, so we're going to fork the repository. Go to [the repo homepage](https://github.com/JaredTheWolf/OpenSourceProtogenCollection) while logged in (sign up, if you haven't) and click the fork button. Once it's forked, click Clone or Download and copy the URL.
 
 Open up a command prompt on Windows or Terminal on macOS/Linux and run `git clone` followed by the URL you copied. It will download all the files.
 
